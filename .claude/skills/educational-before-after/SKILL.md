@@ -155,6 +155,11 @@ clear regrowth).
 From real phone selfies the user shared, these are what make a photo read as
 real rather than AI. Use several in every prompt and mix them across a set:
 
+- **Close enough to see the skin. This comes first.** The area being shown
+  fills most of the frame (phone about 20 cm away): a cheek and jaw with one
+  eye, a hairline with the eyebrows at the bottom edge. Get the phone look
+  from the angle, light and crop, not by moving further away. Only a few
+  pairs per set should be wider shots, and the area must still be large.
 - **Tall vertical frame** (`aspect_ratio: "9:16"` for most; some `3:4`).
 - **Low, close, wide-angle phone.** Often held below the face and pointing up,
   so the **ceiling fills the top of the frame** with a bright LED downlight
