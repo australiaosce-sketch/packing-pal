@@ -95,6 +95,40 @@ after, not just a new outfit:
 - **Faces**: switch between straight-on, three-quarter, profile, camera above
   and camera below.
 
+**Clothes must be obviously different.** The generator copies the outfit from
+the reference image unless told otherwise. In every after prompt, name a new
+garment that differs in **both colour family and type** from the before
+(grey hoodie → red patterned blouse; black vest → cream chunky knit), and say
+"not wearing the same top as the reference".
+
+**Vary the light across the whole set.** Keep a table of each after's light
+source and direction. No two afters in a set share the same source *and*
+direction (e.g. only one "low sun from the left").
+
+**Outdoor light must match.** Outdoors, the face is lit by the same sun or
+overcast sky as the background: same direction, same colour, same brightness.
+A face lit softly like indoors against a bright sunny background looks pasted
+in. Prefer overcast or open shade for outdoor selfies, or say where the sun is
+and that the face shows matching hard shadows.
+
+**Skin texture.** Every face and body shows real skin: visible pores, fine
+lines, a few small marks, slight unevenness, a little shine. Never smooth,
+airbrushed or plastic, even in the after. Say "real skin texture with pores
+and small imperfections, not smooth or airbrushed" in every prompt.
+
+**The difference must be easy to see.** Hair afters show clearly fuller
+hairlines or partings with much less scalp, not a subtle change. Check every
+pair at full size, not as a thumbnail.
+
+### Review checklist (every pair, at full size, written down)
+
+For each pair record pass/fail on: different clothes (colour and type);
+different camera distance (subject size) and angle; different setting;
+light direction different and not repeated in the set; outdoor light
+realistic; skin texture visible in both; condition difference easy to see;
+nothing covering the area; skin colour not lighter. Any fail → regenerate and
+re-check. Don't present a set until every pair passes.
+
 Go through **every** pair in the set this way, not just the ones the user
 points out.
 
