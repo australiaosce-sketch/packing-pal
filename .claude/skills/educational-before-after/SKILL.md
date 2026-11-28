@@ -59,9 +59,12 @@ so use them at most once across the whole bank.
 **Framing by condition:**
 - Glow / tone / dullness: tight close-up, eyebrows to just below the chin, so
   the cheeks, cheekbones and mouth area fill the frame.
-- Ingrown hairs / razor bumps: make the before clearly severe (dense raised
-  bumps, ingrown hairs, dark marks). Avoid the word "pustules", which gets
-  flagged; "many more raised bumps and dark spots" works.
+- Ingrown hairs / razor bumps (pseudofolliculitis barbae): keep it clinically
+  realistic. On dark skin the bumps are small (2–5 mm), firm, skin-coloured to
+  dark brown or purplish (not bright red or pink), scattered along the beard
+  line, jaw, neck or nape, with tiny curled hairs and flat dark marks from old
+  bumps. Don't exaggerate into big pink clusters. Avoid the word "pustules",
+  which gets flagged.
 
 **Skin change:** improved but not cured.
 - Acne: most inflamed bumps gone, 2–3 small ones left, dark marks faded but visible.
