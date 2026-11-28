@@ -129,7 +129,8 @@ For each pair record pass/fail on: different clothes (colour and type);
 different camera distance (subject size) and angle; different setting;
 light direction different and not repeated in the set; outdoor light
 realistic; skin texture visible in both; condition difference easy to see;
-nothing covering the area; skin colour not lighter. Any fail → regenerate and
+nothing covering the area; skin colour not lighter; **sharp, iPhone-quality
+detail (pores and hairs crisp at full size, not soft or smeared)**. Any fail → regenerate and
 re-check. Don't present a set until every pair passes.
 
 Go through **every** pair in the set this way, not just the ones the user
@@ -271,19 +272,27 @@ the page captions.
 
 ## Workflow (Higgsfield)
 
-1. Check `balance`. Use model `gpt_image_2_6`, `quality: "medium"`,
-   `aspect_ratio: "4:5"` (about 1 credit per image, so 2 per pair). Tell the
-   user the rough cost before a large set.
+1. Check `balance`. Use model `gpt_image_2_6`, **`quality: "high"`,
+   `resolution: "2k"`**, `aspect_ratio: "4:5"` (about 2 credits per image, so
+   4 per pair). Tell the user the rough cost before a large set. Don't use
+   `quality: "medium"` at the default 1k: it comes out 896×1120 and looks soft
+   and blurry next to a real phone photo.
 2. **Befores:** `generate_image_batch`, **at most 12 requests per call**.
    Prompt: "Realistic front-facing phone selfie camera photo of <adult person,
    skin tone, hair>, <view/area>. <condition>. In <named UK/US place>,
-   <lighting>, wearing <clothes>, <expression>. Phone grain, real texture, no
-   retouching."
+   <lighting>, wearing <clothes>, <expression>. Real skin texture. <IPHONE>"
 3. **Afters:** pass the before's `job_id` in `medias` with role
    `image_references`: "Same <person> as the reference (same face, SAME skin
    colour) in a NEW front-camera phone selfie about <time> later, <new place>,
    <new light>, wearing <new clothes>, <new expression>, <new angle>, <hair
-   change>. <CLEARLY better, what remains>. Phone grain, no retouching."
+   change>. <CLEARLY better, what remains>. <IPHONE>"
+
+   End **every** prompt with this sharpness line (<IPHONE>), and don't write
+   "phone grain" (it makes images soft):
+
+   > Shot on a recent iPhone main camera: crisp sharp focus on the skin, fine
+   > detail in pores and hairs, natural iPhone HDR and colour, slight
+   > background softness only, no blur, no smoothing, no beauty filter.
 4. To change only part of an existing image (worse condition, new backdrop,
    tighter crop), pass that image as the reference and start the prompt with
    "Edit this photo: keep the same …".
@@ -293,7 +302,10 @@ the page captions.
    into `raw/old/` and similar rather than deleting them.
 7. Build the pairs:
    `python3 .claude/skills/educational-before-after/scripts/make_pairs.py config.json pairs/`
-   (needs Pillow). Make a review sheet and look at it yourself before showing
+   (needs Pillow; default 1200 px per photo, set `"width"` in the config to
+   change it; keep it at 1100 or more so the 2K detail survives). Pairs are
+   about 1.3 MB each, so publish a large bank in several Artifact calls of
+   under 64 MB. Make a review sheet and look at it yourself before showing
    the user. Check: identity holds; clothes, place, angle, light and expression
    all changed; the improvement shows; skin colour didn't lighten; no real
    brands; no repeated backdrops.
