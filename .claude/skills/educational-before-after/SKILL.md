@@ -10,8 +10,10 @@ condition can look like and how it can change over time, on brown and Black skin
 
 ## Ground rules (check these first)
 
-- **These are illustrations, not results.** Every pair is stamped
-  "AI-generated illustration". Never remove the label, and never caption a
+- **These are illustrations, not results.** Every pair gets a small
+  "AI-generated illustration" tag in the corner and a full-width yellow strip
+  underneath: "AI-GENERATED ILLUSTRATION · FOR EDUCATION · NOT A REAL RESULT".
+  `make_pairs.py` adds both. Never remove them, and never caption a
   pair as a real result, testimonial or customer photo.
 - **Not for product claims.** Don't make pairs for, or lay them out as,
   "Real Result · <product>" cards or any ad that implies a product caused the

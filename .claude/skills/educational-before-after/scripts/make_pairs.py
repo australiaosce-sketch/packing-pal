@@ -5,7 +5,8 @@ Usage: python3 make_pairs.py <config.json> <out_dir>
 
 config.json:
 {
-  "label": "AI-generated illustration",          # stamped on every pair; required
+  "label": "AI-generated illustration",          # corner tag on every pair; required
+  "strip": "AI-GENERATED ILLUSTRATION · FOR EDUCATION · NOT A REAL RESULT",  # optional wording for the bottom strip
   "pairs": [
     {"name": "pair_1_jawline", "before": "raw/b1.png", "after": "raw/a1.png", "after_label": "12 WEEKS"},
     ...
@@ -50,6 +51,13 @@ def main(cfg_path, out_dir):
         fn = font(22)
         d.text((out.width - g - 24 - d.textlength(label, font=fn), g + 18), label, font=fn,
                fill=(255, 255, 255), stroke_width=2, stroke_fill=(0, 0, 0))
+        # Full-width strip under the photos so the label survives thumbnails.
+        strip = cfg.get("strip", "AI-GENERATED ILLUSTRATION · FOR EDUCATION · NOT A REAL RESULT")
+        framed = Image.new("RGB", (out.width, out.height + 90), (240, 200, 80))
+        framed.paste(out, (0, 0))
+        fd = ImageDraw.Draw(framed); sf = font(34)
+        fd.text(((out.width - fd.textlength(strip, font=sf)) / 2, out.height + 26), strip, font=sf, fill=(30, 20, 15))
+        out = framed
         out.save(os.path.join(out_dir, p["name"] + ".jpg"), quality=90)
         thumbs.append(out.resize((out.width // 3, out.height // 3)))
     cw, ch = max(t.width for t in thumbs), max(t.height for t in thumbs)
