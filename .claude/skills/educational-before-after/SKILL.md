@@ -143,7 +143,7 @@ forehead or neck.
 
 Make the after an **imperfect amateur selfie**: tilted a few degrees,
 off-centre, cropped in a different place (top of head, chin or an ear cut
-off), slight motion blur or bad exposure. It must never line up with the before.
+off) or bad exposure, but always sharp. It must never line up with the before.
 
 **Vary within a set.** Pairs shouldn't look alike. Mix zoom (extreme close-up
 vs. whole face), severity (mild / moderate / severe), how much is left in the
