@@ -160,6 +160,12 @@ real rather than AI. Use several in every prompt and mix them across a set:
   eye, a hairline with the eyebrows at the bottom edge. Get the phone look
   from the angle, light and crop, not by moving further away. Only a few
   pairs per set should be wider shots, and the area must still be large.
+- **The concern must be clearly visible in both photos, whatever the angle.**
+  Turning, tilting or shooting from below is fine only if the affected area
+  still faces the camera, is well lit (not in shadow or blown out) and is not
+  covered by hair, hands or clothes. In the prompt, name which side and say
+  "turned so the <area> faces the camera". At review, reject any photo where
+  you have to hunt for the condition.
 - **Tall vertical frame** (`aspect_ratio: "9:16"` for most; some `3:4`).
 - **Low, close, wide-angle phone.** Often held below the face and pointing up,
   so the **ceiling fills the top of the frame** with a bright LED downlight
