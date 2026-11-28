@@ -58,6 +58,42 @@ The before and after must look like two separate selfies, taken months apart
 Every photo is a **phone selfie-camera** shot, or a phone held above or behind
 for crowns, partings, napes and backs, or a friend's phone for backs.
 
+### Hard rule: the after must never copy the before's shot
+
+Before showing any pair, put the before and after side by side and check
+these. If **any** match, regenerate the after:
+
+- **Camera angle and viewpoint**: same height, same side, same distance.
+  Change at least one of front / side / three-quarter / from above / from
+  below / from behind, and move the camera closer or further.
+- **Pose**: same body position, same arm position, same head tilt, the top
+  pulled up by the same amount, the same hand placement.
+- **Framing and crop**: the body part sits in the same place in the frame.
+- **Clothes**: same garment, **or the same colour or type** (dark leggings
+  then dark leggings, a black vest then a black vest). Change both colour and type.
+- **Setting and light**: same room, same wall, same light direction.
+
+Shots that are naturally similar need a different *kind* of shot in the
+after, not just a new outfit:
+- **Partings**: before from straight above, after from the front with the head
+  tipped forward, a hand flipping the hair, or a friend's phone at an angle.
+- **Crowns**: before straight above, after from behind at 45° with the head
+  bowed, or lower and to one side.
+- **Backs, lower backs, underarms, napes**: switch between a friend's photo,
+  a mirror selfie twisting round (phone visible), a side or three-quarter view,
+  and arms up vs. arms down.
+- **Knees, shins, feet**: switch between looking down while standing, sitting
+  with knees bent toward the camera, a side view, and legs up on a stool.
+- **Faces**: switch between straight-on, three-quarter, profile, camera above
+  and camera below.
+
+Go through **every** pair in the set this way, not just the ones the user
+points out.
+
+Also check that nothing covers the area being shown in the after: no caps or
+hats over thinning hair, no sleeves over the treated arm, no hair over the
+forehead or neck.
+
 Make the after an **imperfect amateur selfie**: tilted a few degrees,
 off-centre, cropped in a different place (top of head, chin or an ear cut
 off), slight motion blur or bad exposure. It must never line up with the before.
@@ -68,6 +104,19 @@ after, and how strong the result is (soft sheen vs. high-gloss; slight vs.
 clear regrowth).
 
 ## Settings and backdrops
+
+**Backgrounds must look like real phone photos, not catalogue sets.** The
+generator defaults to tidy, evenly lit show-home rooms (glossy kitchens, lamps
+glowing, candles, styled plants), as sharp as the face. These read as fake.
+Add this to **every** prompt:
+
+> Background must look like a real, lived-in place photographed by a phone
+> front camera: slightly out of focus, ordinary everyday clutter, uneven mixed
+> lighting, windows a bit blown out, slight wide-angle lens distortion, no
+> staged show-home styling, no candles, fairy lights or styled props.
+
+When reviewing, reject any image whose background looks staged, too clean,
+too sharp, or lit like a showroom.
 
 - Default to **UK and US** settings, clothing and weather unless the user asks
   otherwise. Name the place in the prompt: "London bus top deck", "US college
