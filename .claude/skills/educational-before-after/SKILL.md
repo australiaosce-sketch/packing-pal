@@ -51,10 +51,24 @@ Name the place explicitly in the prompt, e.g. "residential street in London,
 England: red-brick terraced houses, black iron railings, grey overcast sky".
 "City street" on its own can come out looking like somewhere else.
 
+**No repeated backdrops across sets.** Keep a list of the locations already
+used (including what shows through car windows) and give every pair a
+different one. Red-brick terraced streets in particular turn up by default,
+so use them at most once across the whole bank.
+
+**Framing by condition:**
+- Glow / tone / dullness: tight close-up, eyebrows to just below the chin, so
+  the cheeks, cheekbones and mouth area fill the frame.
+- Ingrown hairs / razor bumps: make the before clearly severe (dense raised
+  bumps, ingrown hairs, dark marks). Avoid the word "pustules", which gets
+  flagged; "many more raised bumps and dark spots" works.
+
 **Skin change:** improved but not cured.
 - Acne: most inflamed bumps gone, 2–3 small ones left, dark marks faded but visible.
 - Melasma / pigmentation: patches lighter and less defined, edges still visible.
-- The change must be obvious at thumbnail size. If a pair looks almost the
+- The change must be obvious at thumbnail size. Write "CLEARLY and noticeably
+  better than the reference" in every after prompt from the start.
+- For glow sets, say "skin colour the SAME depth, not lighter" every time. If a pair looks almost the
   same, regenerate the after asking for a "CLEARLY and noticeably" better result.
 
 **Timings:** mix the after labels across the set, e.g. 12 weeks, 16 weeks,
