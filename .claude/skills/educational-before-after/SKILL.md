@@ -31,7 +31,9 @@ Black skin.
   real person's photo to the generator as a reference.
 - **Everyday brands in the background are fine** (the user asked for them):
   a Kellogg's cereal box on the counter, supermarket bags, a kettle brand. They
-  make rooms look real. Keep them incidental and in the background. **Never**
+  make rooms look real. Keep them incidental and in the background, and use
+  them in no more than about 1 in 6 photos (the same cereal box everywhere
+  looks fake). **Never**
   show a skincare, haircare or pharmacy product brand, or any product near the
   treated area, because that reads as a product result.
 - **No skin lightening.** In every pigmentation, glow or body set, only the
@@ -174,6 +176,9 @@ real rather than AI. Use several in every prompt and mix them across a set:
 - **Eyes not on the lens:** glancing up, sideways, at the screen, half-blinking.
   Mouth relaxed, lips pressed or mid-word. **No moody scowl.**
 - **Hands and arms in shot:** a hand pushing hair back, a sleeve, a shoulder.
+  But never the same hand pose in the before and after (for example, fingers
+  lifting the parting in both). Change who takes the photo (self vs friend),
+  the height and the side as well.
 - **Flat, ordinary light:** cool-white overhead LED, or plain window light. An
   oily shine on the forehead and nose, and slightly blown highlights. Muted,
   slightly grey colour. No warm glow, golden light or "cinematic" look.
