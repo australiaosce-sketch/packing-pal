@@ -40,6 +40,18 @@ For every after, change **all** of these from its before:
 | Lighting | bathroom vanity → window daylight, warm lamp, overcast outdoors |
 | Hair / accessories (optional) | different headscarf, braids restyled, locs down, hair longer or shorter |
 
+| Expression | neutral → smiling, frowning → laughing, serious → relaxed |
+| Body / hair drift | ~6 months later: weight can shift slightly, hair grows or is restyled |
+
+Every photo is a **phone selfie-camera** shot (or a phone held above / behind
+for crowns, napes and backs). Clothing and settings should read as UK or US.
+
+**Vary within a set.** Don't let pairs look alike: mix zoom (extreme close-up
+vs. whole face), severity (mild / moderate / severe), and, for the after,
+how strong the result is (soft sheen vs. high-gloss glow; slight vs. clear
+regrowth). For razor bumps mix tiny dense clusters, a few larger bumps, and
+pairs that are mostly hyperpigmentation.
+
 Make the after an **imperfect amateur selfie**: tilted a few degrees,
 off-centre, cropped in a different place (top of head, chin or an ear cut
 off), a bit too close, slight motion blur or bad exposure. It must never line
@@ -65,6 +77,12 @@ so use them at most once across the whole bank.
   line, jaw, neck or nape, with tiny curled hairs and flat dark marks from old
   bumps. Don't exaggerate into big pink clusters. Avoid the word "pustules",
   which gets flagged.
+
+- Body sets (ashy skin, body hyperpigmentation): women only unless asked.
+- Glowing legs/arms: at least half the afters should be high-shine and glossy,
+  with bright highlights down the shins, not just "a bit less dry".
+- Hair regrowth: realistic partial regrowth only. For Black women, include
+  thinning edges and traction alopecia (braids, ponytails, locs, wig glue).
 
 **Skin change:** improved but not cured.
 - Acne: most inflamed bumps gone, 2–3 small ones left, dark marks faded but visible.
