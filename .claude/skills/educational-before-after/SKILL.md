@@ -67,6 +67,9 @@ fills the frame, the after is taken from further back (more of the person and
 the room visible), or the other way round. Combine that with a different angle
 (height and side). A pair where the face or body part is roughly the same size
 in both photos fails, even if the background changed.
+The area being shown must still be large and clear: for hair, switch between
+an extreme close-up and a head-and-shoulders shot, never waist-up or full
+body where the hairline or crown is too small to judge.
 
 Before showing any pair, put the before and after side by side and check
 these. If **any** match, regenerate the after:
@@ -164,7 +167,19 @@ away from it. Never flat, sourceless, even light. Name the source and side in
 the prompt: "late-afternoon sun from a window on her left, right side of her
 face in shadow".
 
-**Rooms differ and are lived in.** Don't repeat a room style. Bedrooms in
+**Backgrounds must be visibly messy.** "Lived-in" isn't enough; the
+generator still tidies it. Name at least three specific bits of mess in every
+prompt, chosen to fit the room: an unmade bed with a duvet half on the floor,
+clothes piled on a chair, a laundry basket overflowing, shoes kicked off in a
+heap, coats piled on one hook, a charger cable trailing, used mugs and plates,
+crisp packets, a cluttered dressing table, post and keys on a side table,
+kids' toys on the floor, a drying rack of washing, a bin bag by the door,
+scuffed walls, a peeling skirting board, a messy sink with toiletries
+everywhere. Outdoors: wheelie bins, parked cars, litter, weeds, a recycling
+box, a messy porch with junk mail and dead plants. Reject any background
+that looks arranged, symmetrical or photo-shoot clean.
+
+**Rooms differ.** Don't repeat a room style. Bedrooms in
 particular vary: a student room with a cheap desk and fairy-light-free bare
 walls, a cramped shared-house room with laundry on the floor, a tidy older
 person's room with a floral duvet, a dark-painted room with a clothes rail,
