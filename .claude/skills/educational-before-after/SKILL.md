@@ -60,6 +60,14 @@ for crowns, partings, napes and backs, or a friend's phone for backs.
 
 ### Hard rule: the after must never copy the before's shot
 
+**Different camera position, different size.** The after is taken from a
+genuinely different camera position, so the subject appears at a clearly
+different **size and scale** in the frame: if the before is a close-up that
+fills the frame, the after is taken from further back (more of the person and
+the room visible), or the other way round. Combine that with a different angle
+(height and side). A pair where the face or body part is roughly the same size
+in both photos fails, even if the background changed.
+
 Before showing any pair, put the before and after side by side and check
 these. If **any** match, regenerate the after:
 
@@ -115,8 +123,25 @@ Add this to **every** prompt:
 > lighting, windows a bit blown out, slight wide-angle lens distortion, no
 > staged show-home styling, no candles, fairy lights or styled props.
 
+**Light has a direction.** Every photo has one clear light source you can
+point to (a window to one side, a ceiling bulb overhead, a desk lamp, low
+sun), with one side of the face or body brighter and visible shadows falling
+away from it. Never flat, sourceless, even light. Name the source and side in
+the prompt: "late-afternoon sun from a window on her left, right side of her
+face in shadow".
+
+**Rooms differ and are lived in.** Don't repeat a room style. Bedrooms in
+particular vary: a student room with a cheap desk and fairy-light-free bare
+walls, a cramped shared-house room with laundry on the floor, a tidy older
+person's room with a floral duvet, a dark-painted room with a clothes rail,
+a kid's toys in the corner of a parents' room. Vary the level of mess from
+fairly neat to genuinely messy (unmade beds, clothes on chairs, cups, chargers,
+bags). Same for kitchens (small rented galley kitchen, older wooden-cupboard
+kitchen, cluttered family kitchen), bathrooms and living rooms. Name the style
+and the mess level in the prompt.
+
 When reviewing, reject any image whose background looks staged, too clean,
-too sharp, or lit like a showroom.
+too sharp, evenly lit with no light direction, or like a room already used.
 
 - Default to **UK and US** settings, clothing and weather unless the user asks
   otherwise. Name the place in the prompt: "London bus top deck", "US college
@@ -154,10 +179,12 @@ healthy sheen and more even tone around the mouth and cheekbones. Timings
 **Hair thinning to regrowth:**
 - Views: front-facing selfie for hairlines and edges, side angle for temples,
   phone held straight down for partings, phone held above for crowns.
+- Mix: about **70% women, 30% men** (28 and 12 in a set of 40), all aged
+  **20s to about 55**, no older.
 - Cover: thinning edges and traction alopecia in Black women (tight ponytails,
   cornrows, braids, locs, wig glue; at least 5 per 40), widening partings,
   crown and diffuse thinning, postpartum shedding, receding hairlines and
-  crowns in men from their 20s to 60s.
+  crowns in men.
 - Afters: **realistic partial regrowth only**, never a full head of hair. Show
   short new baby hairs along hairlines and edges, a narrower parting, a
   smaller thin patch at the crown, and keep some scalp visible. Older men get
