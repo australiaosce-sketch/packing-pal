@@ -175,7 +175,14 @@ real rather than AI. Use several in every prompt and mix them across a set:
   Real rooms are often fairly plain (white ceiling, door frame, headboard)
   with only a few items, so mix plain and messy.
 - **Flyaway hairs** and frizz at the hairline; the odd grey hair.
-- **The odd imperfect shot:** slight motion blur, tilt, over-exposure.
+- **Imperfect but sharp:** tilt, an awkward crop, a bit of over-exposure are
+  fine. **No motion blur or soft focus**: the user doesn't want blurry
+  images. The skin must stay sharp.
+- **Faces must not look "AI pretty".** Reject smooth, symmetrical, evenly lit,
+  model-like faces with a plastic sheen (this is the most common tell). Ask for
+  ordinary, uneven features, real texture over the whole face (not just the
+  problem area), slight under-eye shadows and uneven tone, and get close
+  enough that texture dominates.
 - **Skin detail:** the user likes clearly visible, fine skin texture (pores,
   fine lines, tiny bumps) when the area is close up. Keep that detail on the
   area being shown, but keep the spots and marks irregular and uneven, not
