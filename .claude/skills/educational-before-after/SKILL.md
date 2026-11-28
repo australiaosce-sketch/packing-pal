@@ -29,10 +29,11 @@ Black skin.
 - **Reference photos from the user.** Screenshots of real people are for
   understanding the look only. Describe what you see in words; never pass a
   real person's photo to the generator as a reference.
-- **No real brands.** Shop signs, logos and products in the background use
-  made-up names ("Valley Pharmacy", "Marco's Deli & Grocery"). Real logos can
-  imply endorsement and bring trademark risk. If one appears (it happens with
-  supermarket car parks), edit it out.
+- **Everyday brands in the background are fine** (the user asked for them):
+  a Kellogg's cereal box on the counter, supermarket bags, a kettle brand. They
+  make rooms look real. Keep them incidental and in the background. **Never**
+  show a skincare, haircare or pharmacy product brand, or any product near the
+  treated area, because that reads as a product result.
 - **No skin lightening.** In every pigmentation, glow or body set, only the
   dark patch, mark or dullness changes. The person's overall skin colour stays
   the same depth. Say "skin colour the SAME depth, not lighter" in every after
@@ -148,6 +149,34 @@ off), slight motion blur or bad exposure. It must never line up with the before.
 vs. whole face), severity (mild / moderate / severe), how much is left in the
 after, and how strong the result is (soft sheen vs. high-gloss; slight vs.
 clear regrowth).
+
+## Make it look like a real phone photo
+
+From real phone selfies the user shared, these are what make a photo read as
+real rather than AI. Use several in every prompt and mix them across a set:
+
+- **Tall vertical frame** (`aspect_ratio: "9:16"` for most; some `3:4`).
+- **Low, close, wide-angle phone.** Often held below the face and pointing up,
+  so the **ceiling fills the top of the frame** with a bright LED downlight
+  making a **starburst lens flare**. The nose and chin look a bit bigger,
+  the face is off-centre, and the chin or top of the head is cut off.
+- **Eyes not on the lens:** glancing up, sideways, at the screen, half-blinking.
+  Mouth relaxed, lips pressed or mid-word. **No moody scowl.**
+- **Hands and arms in shot:** a hand pushing hair back, a sleeve, a shoulder.
+- **Flat, ordinary light:** cool-white overhead LED, or plain window light. An
+  oily shine on the forehead and nose, and slightly blown highlights. Muted,
+  slightly grey colour. No warm glow, golden light or "cinematic" look.
+- **Background in focus** (no portrait blur), and plain or lived-in.
+  Real rooms are often fairly plain (white ceiling, door frame, headboard)
+  with only a few items, so mix plain and messy.
+- **Flyaway hairs** and frizz at the hairline; the odd grey hair.
+- **The odd imperfect shot:** slight motion blur, tilt, over-exposure.
+- **Skin detail:** the user likes clearly visible, fine skin texture (pores,
+  fine lines, tiny bumps) when the area is close up. Keep that detail on the
+  area being shown, but keep the spots and marks irregular and uneven, not
+  perfect round domes spaced evenly.
+- Write "Unedited front-camera phone selfie" and "not posed, not cinematic,
+  no portrait blur" in every prompt.
 
 ## Settings and backdrops
 
@@ -307,8 +336,8 @@ the page captions.
    about 1.3 MB each, so publish a large bank in several Artifact calls of
    under 64 MB. Make a review sheet and look at it yourself before showing
    the user. Check: identity holds; clothes, place, angle, light and expression
-   all changed; the improvement shows; skin colour didn't lighten; no real
-   brands; no repeated backdrops.
+   all changed; the improvement shows; skin colour didn't lighten; no skincare or
+   haircare brands visible; no repeated backdrops.
 8. Share: one gallery page as an Artifact, a section per condition, one figure
    per pair with a caption for area, person and timing. Tell the user the
    credits used and the balance left.
