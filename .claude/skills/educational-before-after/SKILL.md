@@ -58,6 +58,8 @@ this list before showing it.
 | Rubbish, clothes or toys on the floor | "Lived-in" and "messy" wording in prompts. | "Tidy floor, nothing on the floor" in every prompt; review fails any floor clutter. |
 | A background-tidy edit recentred the person, so the before then matched the after (pair 7039) | Edits with the image as reference can drift the framing. | After ANY edit, rerun `shot_check.py` on the pair; if it fails, remake the other image with a new camera recipe. Clean up by editing the image itself (reference = its own job ID), never by regenerating. |
 | Captions and pages showed old images | Phones cache images. | New filenames for every changed pair. |
+| Old sets (ingrown, acne, melasma, glow, body) stayed on the page in the old style after the rules changed, so the user saw the same mistakes again and thought the rules had failed | Only the sets being worked on were redone; "fixed" was reported for the bank. | When any rule changes, audit EVERY published set against it before saying it is fixed. Redo or remove each set that breaks it, and tell the user plainly which sets are still old. |
+| Same eye line and eyes looking the same way in before and after | Expression was left to the generator. | Each camera recipe fixes the eye direction too (down at screen / away off camera / up at screen / straight ahead past the phone / out of frame); before and after always use different recipes. |
 
 ## What makes a pair look real
 
@@ -367,6 +369,14 @@ the page captions.
    not on the lens>. Setting: <room, one to three items>. Light: <source and
    side>. <area> faces the camera, is clearly visible and well lit. Real,
    ordinary face and skin texture, no plastic sheen. <IPHONE>"
+   **Camera recipes (pick a different one for the after, never the same):**
+   - *low*: phone close and low pointing up, chin raised, face fills frame, ceiling strip at top; eyes down at the screen.
+   - *side*: friend at eye level to one side, head and shoulders, face three-quarters; eyes away off camera.
+   - *high*: own arm above eye level, head tilted, face in upper two-thirds, one shoulder; eyes up at the screen.
+   - *macro*: only the area and surrounding skin fill the frame, face cut by the edges; eyes out of frame.
+   - *profile*: phone held out to the side, face near profile; eyes straight ahead past the phone.
+   Good pairs differ in scale as well as angle: low→side, macro→high, side→macro, high→profile, profile→low.
+
 3. **Afters: never pass the before itself as the reference.** The generator
    copies the reference's framing, angle, face size and pose, whatever the
    prompt says, so afters came out as the same shot with new clothes. Instead:
