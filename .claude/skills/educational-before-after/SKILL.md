@@ -41,6 +41,22 @@ Black skin.
   the same depth. Say "skin colour the SAME depth, not lighter" in every after
   prompt and check for it when reviewing.
 
+## Mistakes already made: never repeat these
+
+Each of these reached the user and had to be redone. Check every set against
+this list before showing it.
+
+| Mistake | Why it happened | What prevents it |
+|---|---|---|
+| After is the same shot as the before (same angle, face size, pose; only clothes and room changed) | The before was passed as the reference image, and the generator copies a reference's framing whatever the prompt says. Review was done on thumbnails and new clothes were taken as "different". | Never use the before as the reference: use an identity portrait, or none for faceless shots (Workflow step 3). Run `scripts/shot_check.py`. Ask "would they line up if overlaid?" at full size. |
+| Changing the angle hid the condition (hair over the parting, temple turned away, crown out of shot) | The prompt asked for a new angle but not for the area to stay visible. | Every after names the area and says it faces the camera, is well lit and uncovered; review fails any pair where you have to look for it. |
+| Same hand pose in both (fingers lifting the parting twice) | The pose came from the same view template. | Change who holds the phone, height, side and hands for every after. |
+| Images looked soft and AI | Medium quality at 896×1120, "phone grain" in the prompt. | High quality, 2K, the sharpness line; no "grain". |
+| Faces looked "AI pretty" | Default generator look. | Ordinary uneven features, texture over the whole face, close framing. |
+| Staged show-home rooms, then rooms full of rubbish | Over-correction both ways. | One to three ordinary items, plain to lightly lived-in. |
+| Same light, same sun angle, same brand box in many photos | No tracking across the set. | Keep a table per set of light, room and brands; brands in about 1 in 6 photos at most. |
+| Captions and pages showed old images | Phones cache images. | New filenames for every changed pair. |
+
 ## What makes a pair look real
 
 The before and after must look like two separate selfies, taken months apart
@@ -229,25 +245,18 @@ face in shadow".
 too full of rubbish. Use a few ordinary items (a mug, a towel, a coat on a
 hook, an unmade bed), not piles of litter, bins and clutter in every shot.
 
-**(Older guidance) Backgrounds must be visibly messy.** "Lived-in" isn't enough; the
-generator still tidies it. Name at least three specific bits of mess in every
-prompt, chosen to fit the room: an unmade bed with a duvet half on the floor,
-clothes piled on a chair, a laundry basket overflowing, shoes kicked off in a
-heap, coats piled on one hook, a charger cable trailing, used mugs and plates,
-crisp packets, a cluttered dressing table, post and keys on a side table,
-kids' toys on the floor, a drying rack of washing, a bin bag by the door,
-scuffed walls, a peeling skirting board, a messy sink with toiletries
-everywhere. Outdoors: wheelie bins, parked cars, litter, weeds, a recycling
-box, a messy porch with junk mail and dead plants. Reject any background
-that looks arranged, symmetrical or photo-shoot clean.
+Name one to three ordinary items that fit the room (an unmade duvet, a
+towel on a rail, a mug, a coat on a hook, a kettle, a door frame and light
+switch). Never piles of litter, bins, crisp packets or junk everywhere. Reject
+any background that looks staged and show-home perfect, **and** any that is
+full of rubbish.
 
 **Rooms differ.** Don't repeat a room style. Bedrooms in
 particular vary: a student room with a cheap desk and fairy-light-free bare
 walls, a cramped shared-house room with laundry on the floor, a tidy older
 person's room with a floral duvet, a dark-painted room with a clothes rail,
-a kid's toys in the corner of a parents' room. Vary the level of mess from
-fairly neat to genuinely messy (unmade beds, clothes on chairs, cups, chargers,
-bags). Same for kitchens (small rented galley kitchen, older wooden-cupboard
+a kid's toys in the corner of a parents' room. Vary from plain to lightly lived-in (an unmade bed, a mug, a coat), never
+junk-filled. Same for kitchens (small rented galley kitchen, older wooden-cupboard
 kitchen, cluttered family kitchen), bathrooms and living rooms. Name the style
 and the mess level in the prompt.
 
@@ -334,14 +343,18 @@ the page captions.
 ## Workflow (Higgsfield)
 
 1. Check `balance`. Use model `gpt_image_2_6`, **`quality: "high"`,
-   `resolution: "2k"`**, `aspect_ratio: "4:5"` (about 2 credits per image, so
-   4 per pair). Tell the user the rough cost before a large set. Don't use
+   `resolution: "2k"`**, `aspect_ratio: "9:16"` (tall phone photo; 3:4 for a
+   few). About 2 credits per image, plus about 1 for each identity portrait,
+   so about 5 per pair with a face and 4 without. Tell the user the rough cost before a large set. Don't use
    `quality: "medium"` at the default 1k: it comes out 896×1120 and looks soft
    and blurry next to a real phone photo.
 2. **Befores:** `generate_image_batch`, **at most 12 requests per call**.
-   Prompt: "Realistic front-facing phone selfie camera photo of <adult person,
-   skin tone, hair>, <view/area>. <condition>. In <named UK/US place>,
-   <lighting>, wearing <clothes>, <expression>. Real skin texture. <IPHONE>"
+   Prompt: "Unedited front-camera phone selfie, tall vertical photo of <adult
+   person, skin tone, hair>. <close camera recipe: who holds the phone, height,
+   side, what fills the frame>. <condition>. Wearing <clothes>. <expression, eyes
+   not on the lens>. Setting: <room, one to three items>. Light: <source and
+   side>. <area> faces the camera, is clearly visible and well lit. Real,
+   ordinary face and skin texture, no plastic sheen. <IPHONE>"
 3. **Afters: never pass the before itself as the reference.** The generator
    copies the reference's framing, angle, face size and pose, whatever the
    prompt says, so afters came out as the same shot with new clothes. Instead:
@@ -356,11 +369,13 @@ the page captions.
       describe the person and skin tone in words.
    d. Run `scripts/shot_check.py` on every pair. Any FAIL is regenerated. Then
       also look at the pair yourself at full size.
-   Old wording, kept for reference: pass the before's `job_id` in `medias` with role
-   `image_references`: "Same <person> as the reference (same face, SAME skin
-   colour) in a NEW front-camera phone selfie about <time> later, <new place>,
-   <new light>, wearing <new clothes>, <new expression>, <new angle>, <hair
-   change>. <CLEARLY better, what remains>. <IPHONE>"
+   After prompt: "Same <person> as the reference photo (same face, SAME skin
+   colour), unedited front-camera phone photo <time> later, tall vertical
+   photo, a completely different camera angle and distance. <camera recipe
+   unlike the before's>. <area> clearly visible, well lit, not covered. <slight
+   weight change>. Wearing <new clothes, new colour and type>. <expression>.
+   Setting: <different room, a few items>. Light: <different source/side>.
+   <CLEARLY better, what remains>. <IPHONE>"
 
    End **every** prompt with this sharpness line (<IPHONE>), and don't write
    "phone grain" (it makes images soft):
@@ -381,7 +396,10 @@ the page captions.
    change it; keep it at 1100 or more so the 2K detail survives). Pairs are
    about 1.3 MB each, so publish a large bank in several Artifact calls of
    under 64 MB. Make a review sheet and look at it yourself before showing
-   the user. Check: identity holds; clothes, place, angle, light and expression
+   the user. **Publish gate (no exceptions):** `scripts/shot_check.py` shows
+   no FAIL, or each remaining flag has been looked at full size and written up
+   as a false positive with the reason; and every pair has a written pass on
+   the review checklist. Check: identity holds; clothes, place, angle, light and expression
    all changed; the improvement shows; skin colour didn't lighten; no skincare or
    haircare brands visible; no repeated backdrops.
 8. Share: one gallery page as an Artifact, a section per condition, one figure
