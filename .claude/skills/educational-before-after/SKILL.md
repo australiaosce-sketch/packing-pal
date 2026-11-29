@@ -56,6 +56,7 @@ this list before showing it.
 | Staged show-home rooms, then rooms full of rubbish | Over-correction both ways. | One to three ordinary items, plain to lightly lived-in. |
 | Same light, same sun angle, same brand box (Kellogg's, McDonald's) in many photos | No tracking across the set. | Keep a table per set of light, room and props; any distinctive or branded item at most once in the whole bank. |
 | Rubbish, clothes or toys on the floor | "Lived-in" and "messy" wording in prompts. | "Tidy floor, nothing on the floor" in every prompt; review fails any floor clutter. |
+| A background-tidy edit recentred the person, so the before then matched the after (pair 7039) | Edits with the image as reference can drift the framing. | After ANY edit, rerun `shot_check.py` on the pair; if it fails, remake the other image with a new camera recipe. Clean up by editing the image itself (reference = its own job ID), never by regenerating. |
 | Captions and pages showed old images | Phones cache images. | New filenames for every changed pair. |
 
 ## What makes a pair look real
@@ -264,9 +265,9 @@ full of rubbish.
 
 **Rooms differ.** Don't repeat a room style. Bedrooms in
 particular vary: a student room with a cheap desk and fairy-light-free bare
-walls, a cramped shared-house room with laundry on the floor, a tidy older
+walls, a cramped shared-house room with a clothes rail and a clear floor, a tidy older
 person's room with a floral duvet, a dark-painted room with a clothes rail,
-a kid's toys in the corner of a parents' room. Vary from plain to lightly lived-in (an unmade bed, a mug, a coat), never
+a parents' room with one child's drawing on the wall. Vary from plain to lightly lived-in (an unmade bed, a mug, a coat), never
 junk-filled. Same for kitchens (small rented galley kitchen, older wooden-cupboard
 kitchen, cluttered family kitchen), bathrooms and living rooms. Name the style
 and the mess level in the prompt.
