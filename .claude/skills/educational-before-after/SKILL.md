@@ -31,9 +31,9 @@ Black skin.
   real person's photo to the generator as a reference.
 - **Everyday brands in the background are fine** (the user asked for them):
   a Kellogg's cereal box on the counter, supermarket bags, a kettle brand. They
-  make rooms look real. Keep them incidental and in the background, and use
-  them in no more than about 1 in 6 photos (the same cereal box everywhere
-  looks fake). **Never**
+  make rooms look real. Keep them incidental and in the background, and each
+  one at most once in the whole bank (the same cereal box or takeaway bag
+  everywhere looks fake). Leave them out by default. **Never**
   show a skincare, haircare or pharmacy product brand, or any product near the
   treated area, because that reads as a product result.
 - **No skin lightening.** In every pigmentation, glow or body set, only the
@@ -54,7 +54,8 @@ this list before showing it.
 | Images looked soft and AI | Medium quality at 896×1120, "phone grain" in the prompt. | High quality, 2K, the sharpness line; no "grain". |
 | Faces looked "AI pretty" | Default generator look. | Ordinary uneven features, texture over the whole face, close framing. |
 | Staged show-home rooms, then rooms full of rubbish | Over-correction both ways. | One to three ordinary items, plain to lightly lived-in. |
-| Same light, same sun angle, same brand box in many photos | No tracking across the set. | Keep a table per set of light, room and brands; brands in about 1 in 6 photos at most. |
+| Same light, same sun angle, same brand box (Kellogg's, McDonald's) in many photos | No tracking across the set. | Keep a table per set of light, room and props; any distinctive or branded item at most once in the whole bank. |
+| Rubbish, clothes or toys on the floor | "Lived-in" and "messy" wording in prompts. | "Tidy floor, nothing on the floor" in every prompt; review fails any floor clutter. |
 | Captions and pages showed old images | Phones cache images. | New filenames for every changed pair. |
 
 ## What makes a pair look real
@@ -246,9 +247,18 @@ face in shadow".
 too full of rubbish. Use a few ordinary items (a mug, a towel, a coat on a
 hook, an unmade bed), not piles of litter, bins and clutter in every shot.
 
-Name one to three ordinary items that fit the room (an unmade duvet, a
-towel on a rail, a mug, a coat on a hook, a kettle, a door frame and light
-switch). Never piles of litter, bins, crisp packets or junk everywhere. Reject
+Name one to three ordinary items that fit the room (a towel on a rail, a
+mug, a coat on a hook, a kettle, a door frame and light switch, a lamp).
+**Never any rubbish or clutter on the floor** (no clothes, toys, bags,
+packaging, cans, receipts or litter on the floor, in any photo), and no
+bins, crisp packets or junk anywhere. Say "tidy floor, nothing on the floor"
+in every prompt.
+
+**No repeated props or packaging across a set.** A recognisable item
+(a McDonald's bag, a Kellogg's box, a Cheerios box, a Walmart bag, the same
+kettle or poster) appears at most **once** in the whole bank. Keep a list of
+every branded or distinctive item used and check it before each prompt.
+Branded food packaging is optional, never needed; leave it out by default. Reject
 any background that looks staged and show-home perfect, **and** any that is
 full of rubbish.
 
