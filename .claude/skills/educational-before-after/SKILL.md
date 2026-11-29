@@ -81,10 +81,11 @@ for crowns, partings, napes and backs, or a friend's phone for backs.
 
 **Different camera position, different size.** The after is taken from a
 genuinely different camera position, so the subject appears at a clearly
-different **size and scale** in the frame: if the before is a close-up that
-fills the frame, the after is taken from further back (more of the person and
-the room visible), or the other way round. Combine that with a different angle
-(height and side). A pair where the face or body part is roughly the same size
+different **size and scale** in the frame, but both stay close enough to see
+the skin: for example an extreme close-up in one and a head-and-shoulders or
+three-quarter close shot in the other. Combine that with a different angle
+(height, side, and who holds the phone). Never step back so far that the
+condition can't be judged. A pair where the face or body part is roughly the same size
 in both photos fails, even if the background changed.
 The area being shown must still be large and clear: for hair, switch between
 an extreme close-up and a head-and-shoulders shot, never waist-up or full
