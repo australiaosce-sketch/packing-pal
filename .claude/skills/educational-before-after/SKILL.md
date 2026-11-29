@@ -294,10 +294,29 @@ marks faded but visible. Timings 12 weeks – 5 months.
 still visible. Make sure the affected area faces the camera in the after.
 Timings 3–6 months.
 
-**Dull to glowing (face):** tight close-up, eyebrows to just below the chin,
-so cheeks, cheekbones and mouth area fill the frame. Afters show a visible
-healthy sheen and more even tone around the mouth and cheekbones. Timings
-8–16 weeks.
+**Dull to glowing (face):** close enough to see the skin, with cheeks,
+cheekbones and mouth area clearly visible. Befores: dull, flat, matte or ashy
+skin with no sheen, plus one concern: acne scars and marks, a darker ring
+around the mouth, cheekbone pigmentation, or a grey ashy cast. Timings 3–5
+months.
+
+The glow the user wants in the after is strong and obvious, not a faint
+improvement: clear, even, luminous, dewy skin, with soft light reflecting off
+the cheekbones, forehead, nose bridge and cupid's bow, the old marks faded to
+barely visible, and the same skin colour (not lighter). Real pores still show
+in the highlights, so it reads as healthy skin, not makeup or plastic. Vary it
+across a set, from a soft satin sheen to a high dewy glow; not the same glow on
+everyone. Light the after with soft daylight from a window in front of or
+beside the face, so the sheen shows; light the before flat and overhead. Write
+it out: "visibly glowing, luminous, dewy healthy skin, soft natural highlights
+on the cheekbones, forehead and nose bridge, even tone, same <tone> skin
+colour, real pores visible in the highlights, no makeup look." Never use the
+user's own reference photos as generator input: describe the glow in words.
+The generator tends to under-do the glow (afters came out matte in 3 of 5).
+Check each glow after at full size; if it looks matte, run a skin-only edit
+on that after (reference = its own job ID: "Edit this photo: keep everything
+the same, only make the skin visibly glowing and dewy … same skin colour"),
+then rerun `shot_check.py`.
 
 **Razor bumps / ingrown hairs (pseudofolliculitis barbae)** on Black men:
 - Clinically realistic: mostly small (1–5 mm) firm bumps, skin-coloured to dark
