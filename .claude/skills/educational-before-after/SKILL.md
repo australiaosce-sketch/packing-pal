@@ -128,6 +128,11 @@ pair at full size, not as a thumbnail.
 
 ### Review checklist (every pair, at full size, written down)
 
+First run `scripts/shot_check.py` on the whole set; every FAIL is a fail.
+Then, for each pair, ask: "If I laid the after over the before, would the
+face or body line up?" If yes, it fails, however different the clothes and
+room are. Different clothes and backgrounds do NOT make a different shot.
+
 For each pair record pass/fail on: different clothes (colour and type);
 different camera distance (subject size) and angle; different setting;
 light direction different and not repeated in the set; outdoor light
@@ -220,7 +225,11 @@ away from it. Never flat, sourceless, even light. Name the source and side in
 the prompt: "late-afternoon sun from a window on her left, right side of her
 face in shadow".
 
-**Backgrounds must be visibly messy.** "Lived-in" isn't enough; the
+**Backgrounds: lived-in but not junk-filled.** The user found the backdrops
+too full of rubbish. Use a few ordinary items (a mug, a towel, a coat on a
+hook, an unmade bed), not piles of litter, bins and clutter in every shot.
+
+**(Older guidance) Backgrounds must be visibly messy.** "Lived-in" isn't enough; the
 generator still tidies it. Name at least three specific bits of mess in every
 prompt, chosen to fit the room: an unmade bed with a duvet half on the floor,
 clothes piled on a chair, a laundry basket overflowing, shoes kicked off in a
@@ -333,7 +342,21 @@ the page captions.
    Prompt: "Realistic front-facing phone selfie camera photo of <adult person,
    skin tone, hair>, <view/area>. <condition>. In <named UK/US place>,
    <lighting>, wearing <clothes>, <expression>. Real skin texture. <IPHONE>"
-3. **Afters:** pass the before's `job_id` in `medias` with role
+3. **Afters: never pass the before itself as the reference.** The generator
+   copies the reference's framing, angle, face size and pose, whatever the
+   prompt says, so afters came out as the same shot with new clothes. Instead:
+   a. **Identity portrait:** make one plain passport-style photo from the
+      before (`quality: "medium"`, reference = the before's `job_id`): "same
+      face, same skin colour, same hair; facing straight ahead, head and
+      shoulders, plain light grey wall, soft even light, plain grey t-shirt".
+   b. **After:** pass the identity portrait's `job_id` (not the before's) as
+      `image_references`, with a camera recipe deliberately unlike the
+      before's (different side, height, distance and who holds the phone).
+   c. For faceless shots (nape, back, legs, knees) skip the reference and
+      describe the person and skin tone in words.
+   d. Run `scripts/shot_check.py` on every pair. Any FAIL is regenerated. Then
+      also look at the pair yourself at full size.
+   Old wording, kept for reference: pass the before's `job_id` in `medias` with role
    `image_references`: "Same <person> as the reference (same face, SAME skin
    colour) in a NEW front-camera phone selfie about <time> later, <new place>,
    <new light>, wearing <new clothes>, <new expression>, <new angle>, <hair
